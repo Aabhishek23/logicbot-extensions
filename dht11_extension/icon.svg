@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#028090"/>
+      <stop offset="100%" stop-color="#006070"/>
+    </linearGradient>
+    <linearGradient id="dhtBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#29B6F6"/>
+      <stop offset="100%" stop-color="#0288D1"/>
+    </linearGradient>
+    <linearGradient id="pinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0E0E0"/>
+      <stop offset="100%" stop-color="#9E9E9E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#bgGrad)" stroke="#004d5a" stroke-width="2"/>
+
+  <!-- Sensor Casing Shadow -->
+  <rect x="29" y="21" width="42" height="48" rx="4" fill="#00363f" opacity="0.4"/>
+
+  <!-- Sensor Casing (DHT11 Blue Body) -->
+  <rect x="28" y="20" width="44" height="46" rx="4" fill="url(#dhtBody)" stroke="#01579B" stroke-width="1.5"/>
+
+  <!-- Sensor Vent Grids (Upper Vent) -->
+  <rect x="34" y="25" width="32" height="16" rx="2" fill="#01579B" opacity="0.75"/>
+  <line x1="38" y1="27" x2="38" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="42" y1="27" x2="42" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="46" y1="27" x2="46" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="50" y1="27" x2="50" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="54" y1="27" x2="54" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="58" y1="27" x2="58" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="62" y1="27" x2="62" y2="39" stroke="#E1F5FE" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Lower Symbols on Sensor Body -->
+  <!-- Thermometer Icon -->
+  <rect x="37" y="47" width="2" height="9" rx="1" fill="#FFFFFF"/>
+  <circle cx="38" cy="57" r="2.8" fill="#FF5252"/>
+  <line x1="38" y1="52" x2="38" y2="56" stroke="#FF5252" stroke-width="1.2"/>
+
+  <!-- Humidity Droplet Icon -->
+  <path d="M 61 46 C 61 46, 56 53, 56 56 C 56 58.7, 58.2 61, 61 61 C 63.8 61, 66 58.7, 66 56 C 66 53, 61 46, 61 46 Z" fill="#80D8FF"/>
+
+  <!-- Pins (VCC, DATA, NC, GND) -->
+  <rect x="33" y="66" width="3" height="12" rx="0.5" fill="url(#pinGrad)" stroke="#616161" stroke-width="0.5"/>
+  <rect x="42" y="66" width="3" height="12" rx="0.5" fill="url(#pinGrad)" stroke="#616161" stroke-width="0.5"/>
+  <rect x="55" y="66" width="3" height="12" rx="0.5" fill="url(#pinGrad)" stroke="#616161" stroke-width="0.5"/>
+  <rect x="64" y="66" width="3" height="12" rx="0.5" fill="url(#pinGrad)" stroke="#616161" stroke-width="0.5"/>
+
+  <!-- Text Label -->
+  <text x="50" y="90" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#FFFFFF" letter-spacing="0.5">DHT11</text>
+</svg>
