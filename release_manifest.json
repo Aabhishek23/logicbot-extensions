@@ -1,9 +1,9 @@
 {
-  "release_id": "20261216152352-893bd611522c",
-  "updated_at": "2026-12-16T15:23:52.795377+00:00",
+  "release_id": "20261216155855-e51e8c9f80bb",
+  "updated_at": "2026-12-16T15:58:55.523001+00:00",
   "repo_url": "https://github.com/Aabhishek23/logicbot-extensions",
   "branch": "main",
-  "extensions_count": 7,
+  "extensions_count": 6,
   "total_examples": 0,
   "extensions": [
     {
@@ -11,7 +11,7 @@
       "name": "Bluetooth",
       "version": "1.0.0",
       "author": "microBlock-IDE",
-      "category": "Other",
+      "category": "Sensors",
       "examples_count": 0,
       "examples": []
     },
@@ -20,16 +20,7 @@
       "name": "DHT11",
       "version": "1.1.0",
       "author": "microBlock",
-      "category": "Other",
-      "examples_count": 0,
-      "examples": []
-    },
-    {
-      "id": "oled",
-      "name": "OLED",
-      "version": "1.1.0",
-      "author": "microBlock",
-      "category": "Other",
+      "category": "Sensors",
       "examples_count": 0,
       "examples": []
     },
@@ -38,7 +29,7 @@
       "name": "OLED",
       "version": "1.1.0",
       "author": "microBlock",
-      "category": "Other",
+      "category": "Display",
       "examples_count": 0,
       "examples": []
     },
@@ -47,7 +38,7 @@
       "name": "TicTacToe",
       "version": "1.0.0",
       "author": "Antigravity",
-      "category": "Other",
+      "category": "Games & Interactive",
       "examples_count": 0,
       "examples": []
     },
@@ -56,7 +47,7 @@
       "name": "TicTacToe",
       "version": "1.0.0",
       "author": "microBlock",
-      "category": "Other",
+      "category": "Games & Interactive",
       "examples_count": 0,
       "examples": []
     },
@@ -65,7 +56,7 @@
       "name": "Ultrasonic",
       "version": "2.0.0",
       "author": "microBlock",
-      "category": "Other",
+      "category": "Sensors",
       "examples_count": 0,
       "examples": []
     }
