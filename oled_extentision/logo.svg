@@ -1,0 +1,35 @@
+<svg width="1612" xmlns="http://www.w3.org/2000/svg" height="1441" id="screenshot-46247393-dc76-8004-8008-4e376275615e" viewBox="0 0 1612 1441" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" version="1.1"><style>@font-face {
+    font-family: 'sourcesanspro';
+    font-style: normal;
+    font-weight: 400;
+    font-display: block;
+    src: url(https://design.penpot.app/fonts/sourcesanspro-regular.woff) format('woff');
+  }
+/* ethiopic */
+@font-face {
+  font-family: 'Abyssinica SIL';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/abyssinicasil/v9/oY1H8ezOqK7iI3rK_45WKoc8J5UPDlKlAQ.woff2) format('woff2');
+  unicode-range: U+030E, U+1200-1399, U+2D80-2DDE, U+AB01-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Abyssinica SIL';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/abyssinicasil/v9/oY1H8ezOqK7iI3rK_45WKoc8J5UQDlKlAQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Abyssinica SIL';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/abyssinicasil/v9/oY1H8ezOqK7iI3rK_45WKoc8J5UeDlI.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style><g id="shape-46247393-dc76-8004-8008-4e376275615e"><defs><clipPath id="frame-clip-46247393-dc76-8004-8008-4e376275615e-render-1" class="frame-clip frame-clip-def"><rect rx="0" ry="0" x="0" y="0" width="1612" height="1441" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"/></clipPath></defs><g class="frame-container-wrapper"><g class="frame-container-blur"><g class="frame-container-shadows"><g clip-path="url(#frame-clip-46247393-dc76-8004-8008-4e376275615e-render-1)" fill="none"><g class="fills" id="fills-46247393-dc76-8004-8008-4e376275615e"><rect width="1612" height="1441" class="frame-background" x="0" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill: rgb(0, 0, 0); fill-opacity: 1;" ry="0" rx="0" y="0"/></g><g class="frame-children"><g id="shape-46247393-dc76-8004-8008-4e375f608e9e"><defs><pattern patternUnits="userSpaceOnUse" x="-86" y="-171" width="1784" height="1784" id="fill-0-render-2"><g><image id="fill-image-render-2-0" href="https://design.penpot.app/assets/by-file-media-id/86907e95-1cb8-8122-8008-4e384bf4cf13" preserveAspectRatio="none" width="1784" height="1784" opacity="1"/></g></pattern></defs><g class="fills" id="fills-46247393-dc76-8004-8008-4e375f608e9e"><rect rx="0" ry="0" x="-86" y="-171" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="1784" height="1784" fill="url(#fill-0-render-2)"/></g></g><g id="shape-e3880d72-87ca-80a5-8008-4e383f854dca"><g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="558" y="350" width="496" height="146" rx="0" ry="0"><defs><pattern patternUnits="objectBoundingBox" width="441.6051025390625" height="103.63636016845703" id="fill-0-render-3-0"><g><rect width="441.6051025390625" height="103.63636016845703" style="fill: rgb(227, 255, 98); fill-opacity: 1;"/></g></pattern></defs><g class="fills" id="fills-e3880d72-87ca-80a5-8008-4e383f854dca"><text x="558" y="449.0909056663513" dominant-baseline="ideographic" textLength="441.6051025390625" lengthAdjust="spacingAndGlyphs" style="text-transform: none; font-family: sourcesanspro; letter-spacing: 10px; font-style: normal; font-weight: 400; white-space: pre; font-size: 80px; text-decoration: none; direction: ltr; fill: rgb(227, 255, 98); fill-opacity: 1;">**  AIPL **</text></g><g id="strokes-eac56f9f-f7e9-80cd-8008-4e3a3247c93a-e3880d72-87ca-80a5-8008-4e383f854dca" class="strokes"><g class="inner-stroke-shape"><defs><clipPath id="inner-stroke-render-3-0-e3880d72-87ca-80a5-8008-4e383f854dca-0"><use href="#stroke-shape-render-3-0-e3880d72-87ca-80a5-8008-4e383f854dca-0"/></clipPath><text x="558" y="449.0909056663513" dominant-baseline="ideographic" textLength="441.6051025390625" lengthAdjust="spacingAndGlyphs" id="stroke-shape-render-3-0-e3880d72-87ca-80a5-8008-4e383f854dca-0" style="text-transform: none; font-family: sourcesanspro; letter-spacing: 10px; font-style: normal; font-weight: 400; white-space: pre; font-size: 80px; text-decoration: none; direction: ltr; fill: none; stroke-width: 2; stroke: rgb(227, 255, 98); stroke-opacity: 1;">**  AIPL **</text></defs><use href="#stroke-shape-render-3-0-e3880d72-87ca-80a5-8008-4e383f854dca-0" clip-path="url('#inner-stroke-render-3-0-e3880d72-87ca-80a5-8008-4e383f854dca-0')"/></g></g></g></g><g id="shape-e3880d72-87ca-80a5-8008-4e3947ee0435"><g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="482" y="483" width="496" height="146" rx="0" ry="0"><defs><pattern patternUnits="objectBoundingBox" width="405.29827880859375" height="199.09088134765625" id="fill-0-render-4-0"><g><rect width="405.29827880859375" height="199.09088134765625" style="fill: rgb(125, 227, 255); fill-opacity: 1;"/></g></pattern></defs><g class="fills" id="fills-e3880d72-87ca-80a5-8008-4e3947ee0435"><text x="482" y="672.0908813476562" dominant-baseline="ideographic" textLength="405.29827880859375" lengthAdjust="spacingAndGlyphs" style="text-transform: none; font-family: &quot;Abyssinica SIL&quot;; letter-spacing: 10px; font-style: normal; font-weight: 400; white-space: pre; font-size: 150px; text-decoration: none; direction: ltr; fill: rgb(125, 227, 255); fill-opacity: 1;">Logic</text></g></g></g><g id="shape-e3880d72-87ca-80a5-8008-4e39ea5dbc22"><g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="671" y="636" width="496" height="146" rx="0" ry="0"><defs><pattern patternUnits="objectBoundingBox" width="320.2698669433594" height="199.09088134765625" id="fill-0-render-5-0"><g><rect width="320.2698669433594" height="199.09088134765625" style="fill: rgb(125, 227, 255); fill-opacity: 1;"/></g></pattern></defs><g class="fills" id="fills-e3880d72-87ca-80a5-8008-4e39ea5dbc22"><text x="671" y="825.0908813476562" dominant-baseline="ideographic" textLength="320.2698669433594" lengthAdjust="spacingAndGlyphs" style="text-transform: none; font-family: &quot;Abyssinica SIL&quot;; letter-spacing: 10px; font-style: normal; font-weight: 400; white-space: pre; font-size: 150px; text-decoration: none; direction: ltr; fill: rgb(125, 227, 255); fill-opacity: 1;">BOT</text></g></g></g></g></g></g></g></g></g></svg>
