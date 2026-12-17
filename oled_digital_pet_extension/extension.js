@@ -3,7 +3,7 @@
     description: "Interactive OLED Digital Pet, Emojis & Name Badge for 128x64 SSD1306 OLED! Kids can animate pet moods, blinking/sleeping/scratching cat actions, weather & tea scenes, pet stats HUD, and custom badges.",
     icon: "icon.svg",
     author: "LogicBlocks",
-    version: "1.0.0",
+    version: "1.1.0",
     color: "#8E44AD",
     category: "Display",
     blocks: [

@@ -28,14 +28,16 @@ Blockly.defineBlocksWithJsonArray([
                 "options": [
                     ["Happy", "happy"],
                     ["Surprised", "surprised"],
-                    ["Wink", "wink"],
+                    ["Wink Left", "wink"],
+                    ["Wink Right", "wink_right"],
                     ["Look Left", "look_left"],
                     ["Look Right", "look_right"],
                     ["Look Up", "look_up"],
                     ["Look Down", "look_down"],
                     ["Neutral", "neutral"],
                     ["Sad", "sad"],
-                    ["Crying", "crying"]
+                    ["Crying Left", "crying"],
+                    ["Crying Right", "crying_right"]
                 ]
             }
         ],
@@ -79,8 +81,11 @@ Blockly.defineBlocksWithJsonArray([
                 "name": "action",
                 "options": [
                     ["Blink (Cute)", "blink"],
+                    ["Wink", "wink"],
                     ["Meow & Talk", "meow"],
+                    ["Whisker Twitch", "whisker"],
                     ["Sleep (Zzz)", "sleep"],
+                    ["Sleep Peek Eye", "peek"],
                     ["Angry Scratch!", "scratch"],
                     ["Look Around", "look_around"]
                 ]
@@ -103,8 +108,12 @@ Blockly.defineBlocksWithJsonArray([
                 "name": "scene",
                 "options": [
                     ["Hot Tea & Steam", "tea"],
+                    ["Pour Tea", "pour_tea"],
+                    ["Sip Tea", "sip_tea"],
                     ["Windy Clouds", "windy"],
-                    ["Rainy Storm", "rainy"]
+                    ["Rainy Clouds", "rainy"],
+                    ["Thunderstorm", "thunderstorm"],
+                    ["Clear Sunny Sky", "clear_sky"]
                 ]
             },
             { "type": "field_number", "name": "duration", "value": 4, "min": 1, "max": 30, "precision": 1 }

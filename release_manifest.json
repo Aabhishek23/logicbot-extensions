@@ -1,6 +1,6 @@
 {
-  "release_id": "20261217093841-5bbb901c3a5f",
-  "updated_at": "2026-12-17T09:38:41.501882+00:00",
+  "release_id": "20261217095132-8bdc3ff0ee8b",
+  "updated_at": "2026-12-17T09:51:32.002980+00:00",
   "repo_url": "https://github.com/Aabhishek23/logicbot-extensions",
   "branch": "main",
   "extensions_count": 6,
@@ -27,7 +27,7 @@
     {
       "id": "oled_digital_pet_extension",
       "name": "OLED Digital Pet",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "LogicBlocks",
       "category": "Display",
       "examples_count": 1,
