@@ -1,10 +1,10 @@
 {
-  "release_id": "20261217091447-cf55f4b82aa6",
-  "updated_at": "2026-12-17T09:14:47.521887+00:00",
+  "release_id": "20261217093841-5bbb901c3a5f",
+  "updated_at": "2026-12-17T09:38:41.501882+00:00",
   "repo_url": "https://github.com/Aabhishek23/logicbot-extensions",
   "branch": "main",
-  "extensions_count": 5,
-  "total_examples": 0,
+  "extensions_count": 6,
+  "total_examples": 1,
   "extensions": [
     {
       "id": "bluetooth_ble_extension",
@@ -23,6 +23,17 @@
       "category": "Sensors",
       "examples_count": 0,
       "examples": []
+    },
+    {
+      "id": "oled_digital_pet_extension",
+      "name": "OLED Digital Pet",
+      "version": "1.0.0",
+      "author": "LogicBlocks",
+      "category": "Display",
+      "examples_count": 1,
+      "examples": [
+        "oled_digital_pet_badge.mby"
+      ]
     },
     {
       "id": "oled_extentision",

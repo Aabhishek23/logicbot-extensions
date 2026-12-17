@@ -1,0 +1,12 @@
+{
+  "name": "5. OLED Digital Pet & Badge",
+  "description": "Interactive OLED Digital Pet & Name Badge! Displays your custom LogicBOT badge, pet happiness/energy stats, happy & winking moods, cute blinking cat, meow, sleeping cat with Zzz, and hot tea scene.",
+  "board": "lboard-v1",
+  "extension_id": "oled_digital_pet_extension",
+  "dependencies": [
+    "oled_digital_pet_extension"
+  ],
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"oled_pet_init\" x=\"40\" y=\"30\"><field name=\"scl\">8</field><field name=\"sda\">9</field><next><block type=\"oled_pet_badge\"><field name=\"header\">** AIPL **</field><field name=\"line1\">Logic</field><field name=\"line2\">BOT</field><next><block type=\"controls_forever\"><statement name=\"block\"><block type=\"oled_pet_status_bar\"><field name=\"pet_name\">Milo</field><field name=\"happiness\">95</field><field name=\"energy\">85</field><next><block type=\"oled_pet_animate_mood\"><field name=\"anim\">winking</field><field name=\"loops\">2</field><next><block type=\"oled_pet_cat_action\"><field name=\"action\">blink</field><field name=\"loops\">2</field><next><block type=\"oled_pet_cat_action\"><field name=\"action\">meow</field><field name=\"loops\">2</field><next><block type=\"oled_pet_cat_action\"><field name=\"action\">sleep</field><field name=\"loops\">2</field><next><block type=\"oled_pet_scene\"><field name=\"scene\">tea</field><field name=\"duration\">3</field></block></next></block></next></block></next></block></next></block></next></block></statement></block></next></block></next></block></xml>",
+  "main.py": "import oled_pet\n\noled_pet.init(scl=8, sda=9)\noled_pet.show_badge(\"** AIPL **\", \"Logic\", \"BOT\")\n\nwhile True:\n    oled_pet.show_stats(\"Milo\", 95, 85)\n    oled_pet.animate_emoji(\"winking\", loops=2)\n    oled_pet.cat_action(\"blink\", loops=2)\n    oled_pet.cat_action(\"meow\", loops=2)\n    oled_pet.cat_action(\"sleep\", loops=2)\n    oled_pet.show_scene(\"tea\", duration=3)\n",
+  "updated_at": "2026-12-17T09:34:00Z"
+}
