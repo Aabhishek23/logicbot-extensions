@@ -1,9 +1,9 @@
 {
-  "release_id": "20261216160430-944969231f50",
-  "updated_at": "2026-12-16T16:04:30.008872+00:00",
+  "release_id": "20261217091342-acd8c888b571",
+  "updated_at": "2026-12-17T09:13:42.828378+00:00",
   "repo_url": "https://github.com/Aabhishek23/logicbot-extensions",
   "branch": "main",
-  "extensions_count": 5,
+  "extensions_count": 4,
   "total_examples": 0,
   "extensions": [
     {
@@ -30,15 +30,6 @@
       "version": "1.1.0",
       "author": "microBlock",
       "category": "Display",
-      "examples_count": 0,
-      "examples": []
-    },
-    {
-      "id": "tictactoe",
-      "name": "TicTacToe",
-      "version": "1.0.0",
-      "author": "Antigravity",
-      "category": "Games & Interactive",
       "examples_count": 0,
       "examples": []
     },
