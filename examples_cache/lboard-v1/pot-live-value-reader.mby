@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"text_print\"><value name=\"TEXT\"><block type=\"pin_analog_read\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">200</field></shadow></value></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin, ADC\nfrom time import sleep_ms\n\nadc4 = ADC(Pin(4))\nadc4.atten(ADC.ATTN_11DB)\n\nwhile True:\n  print(adc4.read())\n  sleep_ms(200)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-pot-live-value-reader",
+  "downloadedAt": "2026-12-09T18:53:23.783076+00:00",
+  "name": "Potentiometer Live Value Reader",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Read potentiometer on GPIO 4 (J8/J5 SNS3_OUT, 0-4095) and print live values to Serial Monitor every 200 ms.",
+  "image": ""
+}

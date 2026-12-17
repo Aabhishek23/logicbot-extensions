@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable id=\"var_gap\">gap_ms</variable></variables><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"variables_set\"><field name=\"VAR\" id=\"var_gap\">gap_ms</field><value name=\"VALUE\"><block type=\"math_arithmetic\"><field name=\"OP\">ADD</field><value name=\"A\"><shadow type=\"math_number\"><field name=\"NUM\">40</field></shadow></value><value name=\"B\"><block type=\"math_round\"><field name=\"OP\">ROUND</field><value name=\"NUM\"><block type=\"math_arithmetic\"><field name=\"OP\">DIVIDE</field><value name=\"A\"><block type=\"pin_analog_read\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value><value name=\"B\"><shadow type=\"math_number\"><field name=\"NUM\">5</field></shadow></value></block></value></block></value></block></value><next><block type=\"pin_digital_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">21</field></shadow></value><value name=\"value\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">60</field></shadow></value><next><block type=\"pin_digital_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">21</field></shadow></value><value name=\"value\"><shadow type=\"math_number\"><field name=\"NUM\">0</field></shadow></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><block type=\"variables_get\"><field name=\"VAR\" id=\"var_gap\">gap_ms</field></block></value></block></next></block></next></block></next></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin, ADC\nfrom time import sleep_ms\n\nadc4 = ADC(Pin(4))\nadc4.atten(ADC.ATTN_11DB)\n\nwhile True:\n  gap_ms = 40 + round(adc4.read() / 5)\n  Pin(21, Pin.OUT).value(1)\n  sleep_ms(60)\n  Pin(21, Pin.OUT).value(0)\n  sleep_ms(gap_ms)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-pot-buzzer-speed-control",
+  "downloadedAt": "2026-12-09T18:53:23.783076+00:00",
+  "name": "Potentiometer Buzzer Speed Control",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Control buzzer beep speed on GPIO 21 (J9 header) live using potentiometer on GPIO 4 (fast to slow alarm pattern).",
+  "image": ""
+}

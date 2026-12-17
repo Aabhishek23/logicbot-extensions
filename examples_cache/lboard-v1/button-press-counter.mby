@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable id=\"var_count\">count</variable></variables><block type=\"variables_set\" x=\"60\" y=\"60\"><field name=\"VAR\" id=\"var_count\">count</field><value name=\"VALUE\"><shadow type=\"math_number\"><field name=\"NUM\">0</field></shadow></value><next><block type=\"controls_forever\"><statement name=\"block\"><block type=\"controls_if\"><value name=\"IF0\"><block type=\"pin_button_pressed\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">0</field></shadow></value></block></value><statement name=\"DO0\"><block type=\"math_change\"><field name=\"VAR\" id=\"var_count\">count</field><value name=\"DELTA\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"text_print\"><value name=\"TEXT\"><block type=\"variables_get\"><field name=\"VAR\" id=\"var_count\">count</field></block></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">250</field></shadow></value></block></next></block></next></block></statement></block></statement></block></next></block></xml>",
+  "main.py": "from machine import Pin\nimport time\nfrom time import sleep_ms\n\n_btn_pins = {}\n_btn_prev = {}\n_btn_time = {}\n\ndef buttonPressed(p):\n  if p not in _btn_pins:\n    _btn_pins[p] = Pin(p, Pin.IN, Pin.PULL_UP)\n  return _btn_pins[p].value() == 0\n\ncount = 0\nwhile True:\n  if buttonPressed(0):\n    count = (count if isinstance(count, (int, float)) else 0) + 1\n    print(count)\n    sleep_ms(250)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-button-press-counter",
+  "downloadedAt": "2026-12-09T18:23:00+00:00",
+  "name": "Button Press Counter",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Count how many times the push button on Pin 0 is pressed and print the count to Serial.",
+  "image": ""
+}

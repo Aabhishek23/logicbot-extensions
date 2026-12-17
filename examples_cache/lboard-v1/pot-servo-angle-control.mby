@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable id=\"var_val\">val</variable><variable id=\"var_ang\">angle</variable></variables><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"variables_set\"><field name=\"VAR\" id=\"var_val\">val</field><value name=\"VALUE\"><block type=\"pin_analog_read\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value><next><block type=\"variables_set\"><field name=\"VAR\" id=\"var_ang\">angle</field><value name=\"VALUE\"><block type=\"math_round\"><field name=\"OP\">ROUND</field><value name=\"NUM\"><block type=\"math_arithmetic\"><field name=\"OP\">DIVIDE</field><value name=\"A\"><block type=\"math_arithmetic\"><field name=\"OP\">MULTIPLY</field><value name=\"A\"><block type=\"variables_get\"><field name=\"VAR\" id=\"var_val\">val</field></block></value><value name=\"B\"><shadow type=\"math_number\"><field name=\"NUM\">180</field></shadow></value></block></value><value name=\"B\"><shadow type=\"math_number\"><field name=\"NUM\">4095</field></shadow></value></block></value></block></value><next><block type=\"servo_set_angle\"><field name=\"pin\">20</field><value name=\"angle\"><shadow type=\"math_number\"><field name=\"NUM\">90</field></shadow><block type=\"variables_get\"><field name=\"VAR\" id=\"var_ang\">angle</field></block></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">30</field></shadow></value></block></next></block></next></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin, ADC\nfrom time import sleep_ms\nfrom servo import Servo\n\nadc4 = ADC(Pin(4))\nadc4.atten(ADC.ATTN_11DB)\n_servo_20 = Servo(20)\n\nwhile True:\n  val = adc4.read()\n  angle = round((val * 180) / 4095)\n  _servo_20.write(angle)\n  sleep_ms(30)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-pot-servo-angle-control",
+  "downloadedAt": "2026-12-09T19:30:35.176144+00:00",
+  "name": "Potentiometer Servo Angle Control",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Smooth continuous 0-180 degree Servo control on GPIO 20 using exact linear mapping angle = round((val * 180) / 4095) from Potentiometer on GPIO 4.",
+  "image": ""
+}

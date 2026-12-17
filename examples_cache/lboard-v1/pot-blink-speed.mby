@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable id=\"var_delay\">delay_ms</variable></variables><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"variables_set\"><field name=\"VAR\" id=\"var_delay\">delay_ms</field><value name=\"VALUE\"><block type=\"math_arithmetic\"><field name=\"OP\">ADD</field><value name=\"A\"><shadow type=\"math_number\"><field name=\"NUM\">50</field></shadow></value><value name=\"B\"><block type=\"math_round\"><field name=\"OP\">ROUND</field><value name=\"NUM\"><block type=\"math_arithmetic\"><field name=\"OP\">DIVIDE</field><value name=\"A\"><block type=\"pin_analog_read\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value><value name=\"B\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value></block></value></block></value><next><block type=\"pin_digital_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">10</field></shadow></value><value name=\"value\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><block type=\"variables_get\"><field name=\"VAR\" id=\"var_delay\">delay_ms</field></block></value><next><block type=\"pin_digital_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">10</field></shadow></value><value name=\"value\"><shadow type=\"math_number\"><field name=\"NUM\">0</field></shadow></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><block type=\"variables_get\"><field name=\"VAR\" id=\"var_delay\">delay_ms</field></block></value></block></next></block></next></block></next></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin, ADC\nfrom time import sleep_ms\n\nadc4 = ADC(Pin(4))\nadc4.atten(ADC.ATTN_11DB)\n\nwhile True:\n  delay_ms = 50 + round(adc4.read() / 4)\n  Pin(10, Pin.OUT).value(1)\n  sleep_ms(delay_ms)\n  Pin(10, Pin.OUT).value(0)\n  sleep_ms(delay_ms)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-pot-blink-speed",
+  "downloadedAt": "2026-12-09T18:53:23.783076+00:00",
+  "name": "Potentiometer Blink Speed Controller",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Control LED blink speed on GPIO 10 (J9 / D4) live by turning the potentiometer on GPIO 4 (50 ms to ~1070 ms delay).",
+  "image": ""
+}

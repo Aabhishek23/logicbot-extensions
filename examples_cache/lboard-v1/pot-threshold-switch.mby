@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"controls_if\"><mutation else=\"1\"></mutation><value name=\"IF0\"><block type=\"logic_compare\"><field name=\"OP\">GT</field><value name=\"A\"><block type=\"pin_analog_read\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value><value name=\"B\"><shadow type=\"math_number\"><field name=\"NUM\">2000</field></shadow></value></block></value><statement name=\"DO0\"><block type=\"pin_digital_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">10</field></shadow></value><value name=\"value\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value></block></statement><statement name=\"ELSE\"><block type=\"pin_digital_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">10</field></shadow></value><value name=\"value\"><shadow type=\"math_number\"><field name=\"NUM\">0</field></shadow></value></block></statement><next><block type=\"controls_wait_ms\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">100</field></shadow></value></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin, ADC\nfrom time import sleep_ms\n\nadc4 = ADC(Pin(4))\nadc4.atten(ADC.ATTN_11DB)\n\nwhile True:\n  if adc4.read() > 2000:\n    Pin(10, Pin.OUT).value(1)\n  else:\n    Pin(10, Pin.OUT).value(0)\n  sleep_ms(100)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-pot-threshold-switch",
+  "downloadedAt": "2026-12-09T18:53:23.783076+00:00",
+  "name": "Potentiometer Threshold Switch",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Turn LED on GPIO 10 (J9 / D4) ON when potentiometer on GPIO 4 is above 2000, otherwise OFF.",
+  "image": ""
+}

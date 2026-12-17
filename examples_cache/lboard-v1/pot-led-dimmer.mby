@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable id=\"var_duty\">duty</variable></variables><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"variables_set\"><field name=\"VAR\" id=\"var_duty\">duty</field><value name=\"VALUE\"><block type=\"math_round\"><field name=\"OP\">ROUND</field><value name=\"NUM\"><block type=\"math_arithmetic\"><field name=\"OP\">DIVIDE</field><value name=\"A\"><block type=\"pin_analog_read\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value><value name=\"B\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value></block></value></block></value><next><block type=\"pin_pwm_write\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">10</field></shadow></value><value name=\"value\"><block type=\"variables_get\"><field name=\"VAR\" id=\"var_duty\">duty</field></block></value><next><block type=\"controls_wait_ms\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">30</field></shadow></value></block></next></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin, ADC, PWM\nfrom time import sleep_ms\n\nadc4 = ADC(Pin(4))\nadc4.atten(ADC.ATTN_11DB)\n\nwhile True:\n  duty = round(adc4.read() / 4)\n  PWM(Pin(10), freq=20000, duty=duty)\n  sleep_ms(30)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-pot-led-dimmer",
+  "downloadedAt": "2026-12-09T18:53:23.783076+00:00",
+  "name": "Potentiometer LED Dimmer (PWM)",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Control LED brightness on GPIO 10 (J9 / on-board LED D4) smoothly using potentiometer on GPIO 4 (0-4095 mapped to 0-1023 PWM).",
+  "image": ""
+}

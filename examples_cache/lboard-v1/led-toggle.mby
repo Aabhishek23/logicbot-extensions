@@ -1,0 +1,12 @@
+{
+  "main.xml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"controls_forever\" x=\"60\" y=\"60\"><statement name=\"block\"><block type=\"pin_toggle\"><value name=\"pin\"><shadow type=\"math_number\"><field name=\"NUM\">2</field></shadow></value><next><block type=\"controls_wait\"><value name=\"time\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value></block></next></block></statement></block></xml>",
+  "main.py": "from machine import Pin\nfrom time import sleep\n\n_pin_state = {}\n\ndef togglePin(p):\n  _pin_state[p] = 0 if _pin_state.get(p, 0) else 1\n  Pin(p, Pin.OUT).value(_pin_state[p])\n\n\nwhile True:\n  togglePin(2)\n  sleep(1)\n",
+  "config.json": "{\"mode\": \"block\", \"github\": null, \"board\": \"lboard-v1\", \"level\": \"Beginner\"}",
+  "id": "lboard-v1-led-toggle",
+  "downloadedAt": "2026-12-09T18:03:00+00:00",
+  "name": "LED Toggle",
+  "board": "lboard-v1",
+  "difficulty": "beginner",
+  "description": "Toggle the LED on Pin 2 ON and OFF every 1 second using pin_toggle in a forever loop.",
+  "image": ""
+}
